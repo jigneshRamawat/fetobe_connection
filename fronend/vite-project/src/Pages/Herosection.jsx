@@ -4,7 +4,6 @@ function Herosection() {
 
     const [product, setProduct] = useState([]);
 
-
     const fetchProduct = async()=>{
         try{
             const responce = await fetch("http://localhost:3000/products")
@@ -22,7 +21,7 @@ function Herosection() {
 
   return (
 
-    <div className=" w-full min-h-screen flex flex-col items-center bg-white">
+    <div className=" absolute top-15 w-full min-h-screen flex flex-col items-center bg-white">
 
       <h1 className="text-4xl font-extrabold my-10 text-center">
         Trending
